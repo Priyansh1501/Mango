@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FrontEnd", "FrontEnd", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Gateway", "Gateway", "{911CD279-2E79-488F-AB4D-C4D4F0EEFD8C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Integration", "Integration", "{0B345CB2-66B7-402D-BDEC-E398B3EE4DB1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{20DB0738-8D3A-4AF8-9192-AF870AE9FDDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Services.Coupon", "Mango.Services.Coupon\Mango.Services.Coupon.csproj", "{029D5B29-5CBA-4FB2-A547-CF6F4B1ADCB6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{029D5B29-5CBA-4FB2-A547-CF6F4B1ADCB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{029D5B29-5CBA-4FB2-A547-CF6F4B1ADCB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{029D5B29-5CBA-4FB2-A547-CF6F4B1ADCB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{029D5B29-5CBA-4FB2-A547-CF6F4B1ADCB6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{029D5B29-5CBA-4FB2-A547-CF6F4B1ADCB6} = {20DB0738-8D3A-4AF8-9192-AF870AE9FDDB}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72FB420F-FF19-4B57-9AF2-B105B35B73A9}
+	EndGlobalSection
+EndGlobal
